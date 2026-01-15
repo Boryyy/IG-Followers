@@ -1,0 +1,5 @@
+{
+    "sessionid": "YOUR_SESSION_ID_HERE",
+    "csrftoken": "YOUR_CSRF_TOKEN_HERE",
+    "ds_user_id": "YOUR_USER_ID_HERE"
+}

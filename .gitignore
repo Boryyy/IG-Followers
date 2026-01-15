@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Config files (contains sensitive cookies)
+config.json
+# But allow example config
+!config.example.json
+
+# Output files
+followers.json
+following.json
+instagram followers *.txt
+instagram following *.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
